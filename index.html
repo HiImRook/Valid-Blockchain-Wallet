@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valid Wallet</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <div id="app">
+    <div id="auth-screen" class="screen active">
+      <div class="auth-container">
+        <h1>Valid Wallet</h1>
+        <div id="auth-content">
+          <button id="create-wallet-btn" class="primary-btn">Create New Wallet</button>
+          <button id="import-wallet-btn" class="secondary-btn">Import Existing Wallet</button>
+          <div id="unlock-form" class="hidden">
+            <input type="password" id="password-input" placeholder="Enter password">
+            <button id="unlock-btn" class="primary-btn">Unlock</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="wallet-screen" class="screen">
+      <div class="top-bar">
+        <img src="logo.png" alt="Valid" class="wallet-logo">
+        <button id="back-btn" class="back-btn hidden">←</button>
+        <nav class="main-nav">
+          <button class="nav-btn active" data-tab="dashboard">Dashboard</button>
+          <button class="nav-btn" data-tab="assets">Assets</button>
+          <button class="nav-btn" data-tab="voting">Voting</button>
+          <button class="nav-btn" data-tab="account">Account</button>
+          <button class="nav-btn" data-tab="dapps">DApps</button>
+        </nav>
+        <button id="lock-btn" class="lock-btn">Lock</button>
+      </div>
+
+      <div class="wallet-container">
+        <div id="left-panel" class="left-panel hidden"></div>
+        <div id="main-content" class="main-content"></div>
+      </div>
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay hidden">
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js?v=2"></script>
+</body>
+</html>
