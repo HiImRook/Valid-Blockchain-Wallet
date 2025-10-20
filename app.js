@@ -6,6 +6,7 @@ const MOCK_VOTING_POWER = 2.4
 const MOCK_LEVEL = 5
 const MOCK_EXP = 750
 const MOCK_STREAK = 7
+const VLID_SYMBOL = '߇'
 
 function init() {
   appState.set('currentTab', 'dashboard')
@@ -300,7 +301,7 @@ function renderDashboard() {
         </div>
       </div>
       
-      <div class="balance-amount" style="margin: 1rem 0 0.5rem 0;">${MOCK_BALANCE.toLocaleString()}</div>
+      <div class="balance-amount" style="margin: 1rem 0 0.5rem 0;">${MOCK_BALANCE.toLocaleString()} ${VLID_SYMBOL}</div>
       <div class="balance-label">Total Balance</div>
       
       <div class="quick-actions">
@@ -330,7 +331,7 @@ function renderDashboard() {
         
         <div class="stat-card">
           <div class="stat-label">Staked Amount</div>
-          <div class="stat-value">${MOCK_STAKED.toLocaleString()}</div>
+          <div class="stat-value">${MOCK_STAKED.toLocaleString()} ${VLID_SYMBOL}</div>
           <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1);">
             <div>
               <div class="stat-label" style="margin-bottom: 0.25rem;">Epoch Ends</div>
@@ -338,7 +339,7 @@ function renderDashboard() {
             </div>
             <div style="text-align: right;">
               <div class="stat-label" style="margin-bottom: 0.25rem;">Est. Rewards (Yearly)</div>
-              <div style="color: var(--accent); font-size: 0.875rem; font-weight: 600;">+${(MOCK_STAKED * 0.12).toFixed(0)}</div>
+              <div style="color: var(--accent); font-size: 0.875rem; font-weight: 600;">+${(MOCK_STAKED * 0.12).toFixed(0)} ${VLID_SYMBOL}</div>
             </div>
           </div>
         </div>
@@ -372,11 +373,11 @@ function renderAssets(subview) {
       <div style="margin-top: 2rem;">
         <div class="stat-card" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
           <div>
-            <div style="font-weight: 600; font-size: 1.125rem; color: var(--text-on-dark);">VLid</div>
+            <div style="font-weight: 600; font-size: 1.125rem; color: var(--text-on-dark);">${VLID_SYMBOL}Lid</div>
             <div class="stat-label">USD</div>
           </div>
           <div style="text-align: right;">
-            <div style="font-weight: 600; font-size: 1.125rem; color: var(--text-on-dark);">${MOCK_BALANCE.toLocaleString()}</div>
+            <div style="font-weight: 600; font-size: 1.125rem; color: var(--text-on-dark);">${MOCK_BALANCE.toLocaleString()} ${VLID_SYMBOL}</div>
             <div class="stat-label">$${(MOCK_BALANCE * 1.5).toFixed(2)}</div>
           </div>
         </div>
@@ -403,7 +404,7 @@ function renderVoting(subview) {
       <h2>Active Proposals</h2>
       <div class="stat-card" style="margin-top: 2rem;">
         <h3 style="color: var(--text-on-dark);">Proposal #42: Dev Fund Distribution</h3>
-        <p style="color: var(--text-on-dark); opacity: 0.8; margin: 1rem 0;">Allocate 50,000 tokens for Q4 development.</p>
+        <p style="color: var(--text-on-dark); opacity: 0.8; margin: 1rem 0;">Allocate 50,000 ${VLID_SYMBOL} for Q4 development.</p>
         <div style="display: flex; gap: 0.5rem;">
           <button class="action-btn" onclick="alert('Voted Yes')">Vote Yes</button>
           <button class="action-btn" onclick="alert('Voted No')">Vote No</button>
